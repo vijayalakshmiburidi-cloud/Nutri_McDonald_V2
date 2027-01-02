@@ -38,3 +38,4 @@ evals/
 
 # Experimental routing approach - not used by V2 orchestrator
 /core/multiintent_router.py
+LICENCE
