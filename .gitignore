@@ -1,0 +1,40 @@
+# ── CRITICAL CREDENTIAL PROTECTION ──
+.env
+*.env
+
+# ── LOGS & USER SESSIONS ──
+logs/
+*.log
+
+# ── LOCAL ARTIFACTS & VECTOR STORAGE ──
+chroma_mcdonalds/
+
+
+# ── ENVIRONMENT CLUTTER & VENV ──
+Nutri/
+__pycache__/
+*.pyc
+
+# ── EDITOR AND IDE CONFIGURATIONS ──
+.vscode/
+.idea/
+.DS_Store
+
+mcdonalds_product_descriptions/
+.env.*/
+.venv/
+venv/
+evals/
+
+# Legacy Version 1 files - keep locally, exclude from V2 GitHub release
+/core/orchestrator.py
+/core/memory.py
+/core/router.py
+/tools/sql_engine.py
+/data_pipeline/load_databases.py
+
+# Old Version 1 entry point
+/app.py
+
+# Experimental routing approach - not used by V2 orchestrator
+/core/multiintent_router.py

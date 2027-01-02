@@ -1,0 +1,100 @@
+produc_ ID,product_family,Menu Items,product_des
+1,McVeggie Burger,McVeggie Burger,"A delectable patty made of green goodness, potatoes, peas, carrots and a selection of Indian spices. Topped with crispy lettuce, mayonnaise, and packed into sesame toasted buns."
+2,McAloo Tikki Burger,McAloo Tikki Burger,"A golden fried vegetarian patty prepared with peas, potato and infused with aromatic spices. Clubbed with sliced tomatoes, shredded red onion, and tangy tomato mayonnaise. Served in a warm toasted bun."
+3,McSpicy Paneer Burger,McSpicy Paneer Burger,Crispy and spicy paneer patty with creamy tandoori sauce and crispy lettuce topping.
+4,Spicy Paneer Wrap,Spicy Paneer Wrap,"Tender paneer patty with a fiery, crunchy batter coating; dressed with fresh veggies and seasonings; topped with creamy sauce; and a dash of mustard and melted cheese."
+5,American Veg Burger,American Veg Burger,"Crispy corn and cheese patty covered, a slice of cheese, and seasoned with creamy cocktail sauce, jalapeños and shredded onions between fresh burger buns."
+6,Veg Maharaja Mac,Veg Maharaja Mac,A double-decker toasted Maharaja bun sandwiched with one layer of corn & cheese patty; crunchy iceberg lettuce; shredded onion; and a slice of cheese. Topped with another layer of corn & cheese patty; and crunchy iceberg lettuce infused with harberno sauce.
+7,Green Chilli Aloo Naan,Green Chilli Aloo Naan,A crunchy aloo kebab patty sits inside a grilled butter naan.Masaledar spice with habanero sauce and onion shreds.
+8,Pizza Puff,Pizza Puff,"A blend of assorted vegetables (carrot, beans,capsicum, onion & green peas); mozzarella cheese mixed with tomato sauce; and exotic spices stuffed in rectangle shaped savoury dough. Quick frozen."
+9,Mc chicken Burger,Mc chicken Burger,A tender chicken patty with creamy mayonnaise and lettuce in a toasted bun.
+10,FILLET-O-FISH Burger,FILLET-O-FISH Burger,"Made with Alaskan Pollock sourced from sustainable fisheries; topped with a melty American cheese slice and creamy tartar sauce; and served on a soft, steamed bun."
+11,Mc Spicy Chicken Burger,Mc Spicy Chicken Burger,"Zesty and redolent whole muscle leg meat patty: Fried to perfect golden tan; quenched with creamy veg mayo and garden-fresh shredded iceberg lettuce. The sandwich is served in fresh, sesame-studded quarter pounder bun."
+12,Spicy Chicken Wrap,Spicy Chicken Wrap,"Juicy chicken coated with hot and crispy batter; dressed with a fresh salad of lettuce, onions, tomatoes and seasonings. Served with creamy sauce and supple cheese slices."
+13,Chicken Maharaja Mac,Chicken Maharaja Mac,A double-decker toasted Maharaja bun sandwiched with one layer of flame-grilled chicken patty; crunchy iceberg lettuce; shredded onion; and a slice of cheese. Topped with another layer of flame-grilled chicken patty; tomato slices; and crunchy iceberg lettuce infused with harberno sauce.
+14,American Chicken Burger,American Chicken Burger,"Grilled chicken patty covered with a slice of cheese, a dollop of spicy habanero sauce, jalapeños and shredded onions between fresh burger buns."
+15,Chicken Kebab Burger,Chicken Kebab Burger,"The chicken kebab patty paired with tangy rasam sauce and shredded onions, arranged on a perfectly grilled butter naan."
+16,Green Chilli Kebab naan,Green Chilli Kebab naan,A crunchy chicken kebab patty sits inside a grilled butter naan.Masaledar spice with habanero sauce and onion shreds.
+17,Mc Egg Masala Burger,Mc Egg Masala Burger,"Masala McEgg Burger is just that – A soft, steamed egg patty, topped with spicy masala seasoning, onions and Habanero sauce between toasted buns."
+18,Mc Egg Burger,Mc Egg Burger for Happy Meal,"Made with the freshest, warm, off-the-farm egg; steamed to perfection in our specialised steamer; and made tasty with a sprinkling of magic masala. Sandwiched between freshly toasted buns, topped off with creamy mayo and some crunchy onion."
+19,Ghee Rice with Mc Spicy Fried Chicken 1 pc,Ghee Rice with Mc Spicy Fried Chicken 1 pc,"Crunchy vegetables like zucchini, green peas, corn, and carrots served on a bed of rice and bulgur, with creamy, cheesy sauce paired with one piece of spicy fried chicken."
+20,McSpicy Fried Chicken 1 pc,McSpicy Fried Chicken 1 pc,The chicken pieces are marinated in a batter that has herbs and spices.ghost pepper is one of the spice that elevates the taste.
+21,Chicken McNuggets,4 piece Chicken McNuggets,"Bite-sized pieces of breaded, boneless chicken formed in various shapes (Ball, Boot, Bell & Bone) fried and served hot with smoky Barbeque Sauce or Mustard Sauce."
+24,Chicken Strips,2 piece Chicken Strips,"A succulent chicken breast, rolled into a crispy batter and fried golden, together with a sauce."
+27,Fries,Regular Fries,"our fries are made from pale yellow potatoes sourced from Mehsana (Gujarat), and fried in 100% vegetable cooking oil. The core and crust are separated from the potatoes, which gives our fries a flavor like the Milly potato."
+30,Wedges,Regular Wedges,Thickly cut pieces of potato fried and sprinkled with spices.
+34,L1 Coffee with milk,L1 Coffee with milk,An irrestible blend of espresso and soft serve with whipped cream on top.
+35,Double Chocochips Muffin,Double Chocochips Muffin,Dark Brown Egg free Chocolate muffin with  Choco chips.
+36,Vanilla Chocochips Muffin,Vanilla Chocochips Muffin,Vanilla Muffin filled with rich chocolate chips.
+37,Veg McMuffin,Veg McMuffin,A delicious grilled spinach and corn veg patty served in a warm toasted muffin.
+38,Double Cheese McMuffin,Double Cheese McMuffin,A hearty veg muffin layered with cheese and creamy sauce
+39,Spicy Egg McMuffin,Spicy Egg McMuffin,A steamed egg coated with spicy masala served in a warm toasted muffin
+40,Sausage Mc Muffin,Sausage Mc Muffin,A warm toasted muffin with sausage and cheese
+41,Sausage Mc Muffin with egg,Sausage Mc Muffin with egg,A warm toasted muffin stacked with steamed egg a savoury sausage patty and a slice of cheese.
+42,Egg McMuffin,Egg McMuffin,A steamed egg served in a warm toasted muffin.
+43,Hot Cake with maple syrup,Hot Cake with maple syrup,A warm pluffy pancakes with maple syrup
+44,Hash Brown,Hash Brown,"A perfectly fried potato hash brown:crisp ouside,soft inside"
+45,Espresso,Espresso,Concentrated black coffee shot.
+46,Espresso Machiato,Espresso Machiato,An Espresso with a dollop of foam milk. macchiato means coffee with a spot of milk.
+47,Americano,Americano (S),Made with signature McCafe coffee combined with hot water.
+50,Cappuccino,Cappuccino (S),"A refreshingly warm shot of espresso made with 100% Arabica beans, topped with milk that is steamed to a thick, perfect froth."
+53,Latte,Latte (S),"A smooth and sophisticated drink, made with our signature McCafé espresso and topped with 100% real milk, steamed and frothed."
+56,Flat White,Flat White (S),"Our signature McCafé espresso made with 100% Arabica beans, blended with steamed and slightly frothed 100% real milk."
+59,Mocha,Mocha (S),"A refreshing combination of well-ground coffee beans and white steamed milk, topped off with dark froth."
+62,Babyccino,Babyccino,"Babyccino is a caffeine-free warm milk drink, frothed up with steam.made for young children."
+63,Hot Chocolate,Hot Chocolate (S),Sinful chocolate whisked with silky steamed milk and topped with an even sweeter touch of chocolate.
+66,Premium Dark Hot Chocolate,Premium Dark Hot Chocolate,A melty Dark Hot chocolate served in gusto glasses with curved handles.
+67,Double Dark Hot Chocolate,Double Dark Hot Chocolate,"A rich and creamy hot chocolate made with milk and flurry choco dip ,finished with a dusting of chocolate powder."
+68,English Breakfast,English Breakfast (S),A traditional blend of black tea
+71,Moroccon Mint Green Tea,Moroccon Mint Green Tea (S),Freshly brewed refreshing tea with a hint of the Moroccan Mint flavour.
+74,Strawberry Green Tea,Strawberry Green Tea (S),Freshly brewed refreshing tea flavoured with fruity strawberries
+77,Lemon Ice Tea,Lemon Ice Tea,A blend of aromatic tea and the fruity flavour of lemon.
+78,Strawberry Ice Tea,Strawberry Ice Tea,A blend of aromatic tea and the fruity flavour of strawberry
+79,Green Apple Ice Tea,Green Apple Ice Tea,A blend of aromatic tea and the fruity flavour of green apple
+80,Iced Coffee,Iced Coffee,Classic coffee poured over ice with soft serve.
+81,Cold Coffee Frappe,Cold Coffee Frappe,"Coffee Frappe, which blends McCafé’s signature coffee with chocolate, topping it with chocolate sauce and whipped cream."
+82,Mocha Frappe,Mocha Frappe,"A delicious blend of coffee, chocolate sauce, and soft serve."
+83,Chocolate Oreo Frappe,Chocolate Oreo Frappe,"Chocolate Frappe, which is chocolate blended with ice and Oreo cookies and topped with whipped cream."
+84,Strawberry Shake,Strawberry Shake,The perfect blend of creamy vanilla soft serve and strawberry flavor.
+85,Chocolate Shake,Chocolate Shake,Made with creamy soft serve & chocolate syrup.
+86,Mango Smoothie,Mango Smoothie,"A delicious mix of mangoes, soft serve mix and blended ice."
+87,Mixed Berry Smoothie,Mixed Berry Smoothie,"A mix of mixed berries, blended together with our creamy soft serve."
+88,Raw Mango Cooler,Raw Mango Cooler,"The Raw Mango cooler, which is tangy and sweet raw mango syrup with mango bits blended with chilled water."
+89,Mix Berry Cooler,Mix Berry Cooler,"The goodness of pureed strawberries and blueberries, with lots and lots of ice"
+90,Sweet Lime Beverage,Sweet Lime Beverage,"The citrusy chilled drink,sweet lime with ice."
+91,Iced Americano,Iced Americano,Freshly brewed coffee served over ice.
+92,American Mud Pie Shake,American Mud Pie Shake,"Creamy and rich with chocolate, blended with gooey muffin chunks."
+93,Soft serve cone,Soft serve cone,Creamy vanilla soft-serve on a cone made from 100% dairy milk
+94,McSwirl ChocoDip,McSwirl ChocoDip,Delightful soft-serve with a delectable chocolate topping.
+95,Soft Serve: Hot Fudge,Regular Soft Serve: Hot Fudge,Creamy vanilla soft-serve topped with thick and rich hot fudge.
+97,Soft Serve: Strawberry,Regular Soft Serve: Strawberry,Creamy vanilla soft-serve with strawberry topping.
+99,Soft Serve: Brownie with Hot Fudge,Regular Soft Serve: Brownie with Hot Fudge,Creamy vanilla soft serve mix with Hazelnut brownie and Hot fudge topping
+101,Blackforest,Regular Blackforest,Milk-based frozen dessert with black forest
+103,McFlurry - Oreo,Small McFlurry - Oreo,Milk-based frozen dessert with oreo cookies.
+105,American Triple Cheese Chicken,American Triple Cheese Chicken,"A cheese-filled flame-grilled chicken patty with jalapenos, shredded lettuce and cheese slice layered between whole wheat buns."
+106,American Triple Cheese Veg,American Triple Cheese Veg,"A cheese-filled crunchy corn patty, with jalapenos, shredded lettuce and cheese slice layered between whole wheat buns."
+107,Cheese Lava Burger,Veg Cheese Lava Burger,"Veg patty endlessly oozing with cheese, seasoned with roasted chipotle sauce, shredded onions, jalapenos, and salad, layered between freshly toasted buns."
+108,Chicken Cheese Lava Burger,Chicken Cheese Lava Burger,"Flame-grilled chicken patty  endlessly oozing with cheese, seasoned with roasted chipotle sauce, shredded onions, jalapenos, and salad, layered between freshly toasted buns."
+109,Chunky Chipotle American Burger Chicken,Chunky Chipotle American Burger Chicken,"With freshly toasted sesame buns, where the roasted chipotle sauce along with the crunchy onion shreds. The fresh jalapenos and salad mix add the freshness to the McDonald’s Cheese lava burger."
+110,McSpicy Premium Chicken Burger,McSpicy Premium Chicken Burger,"A Combo of a spicy chicken patty, steamed egg patty, topped with lettuce, jalapenos and cheese slice, cocktail sauce & cheese sauce."
+111,McSpicy Premium Veg Burger,McSpicy Premium Veg Burger,"A wholesome Spicy Paneer patty, Lettuce topped with Jalapenos and Cheese slice, Spicy Cocktail sauce & Cheese sauce."
+112,Piri piri Mc Spicy Chicken Burger,Piri piri Mc Spicy Chicken Burger,"A spicy chicken patty with Piri-Piri creamy sauce, crunchy lettuce and Piri-Piri seasoned buns."
+113,Piri piri Mc Spicy paneer Burger,Piri piri Mc Spicy paneer Burger,"Piri Piri McSpicy™ Paneer Burger  that has a spicy paneer patty, Piri Piri creamy sauce, and fresh, crunchy lettuce between sesame buns"
+114,Cheesy Veg Nuggets,Cheesy Veg Nuggets (6pc),"Crispy Potato Cheese Nuggets, perfectly seasoned and fried golden."
+116,Small Coca-Cola,Small Coca-Cola,Refreshing Coca-cola served chilled for a satisfying sip every time.
+117,Medium Coca-Cola,Medium Coca-Cola,Refreshing Coca-cola served chilled for a satisfying sip every time.
+118,Large Coca-Cola,Large Coca-Cola,Refreshing Coca-cola served chilled for a satisfying sip every time.
+119,Small Fanta Oragne,Small Fanta Oragne,A chilled orange flavoured soft drink.
+120,Medium Fanta Orange,Medium Fanta Orange,A chilled orange flavoured soft drink.
+121,Large Fanta Oragne,Large Fanta Oragne,A chilled orange flavoured soft drink.
+122,Small Thums-up,Small Thums-up,Refreshing Thums-up served chilled for a satisfying sip every time.
+123,Medium Thums-up,Medium Thums-up,Refreshing Thums-up served chilled for a satisfying sip every time.
+124,Large Thums-up,Large Thums-up,Refreshing Thums-up served chilled for a satisfying sip every time.
+125,Small Sprite,Small Sprite,A chilled lemon lime flavoured soft drink.
+126,Medium Sprite,Medium Sprite,A chilled lemon lime flavoured soft drink.
+127,Large Sprite,Large Sprite,A chilled lemon lime flavoured soft drink.
+128,Coke Float,Coke Float,"A refreshing soft drink, coke cola soft drink served in a glass,topped with creamy ice cream floating on top."
+129,Fanta Float,Fanta Float,"A refreshing soft drink, fanta served in a glass,topped with creamy ice cream floating on top."
+130,Sprite Float,Sprite Float,"A refreshing  soft drink,sprite served in a glass,topped with creamy ice cream floating on top."
+131,Coke Zero Can,Coke Zero Can,"The coca cola ,served chilled with zero sugar."
+141,Mixed Fruit Beverage,Mixed Fruit Beverage,"Made with puree, pulp & juice from 6 delicious fruits."
